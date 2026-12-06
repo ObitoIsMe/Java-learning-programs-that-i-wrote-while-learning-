@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class RectangleArea {
     public static void main(String[] args){
 
-        //MY FIRST JAVA PROGRAM
+        //Program to find area of a rectangle
 
         double width;
         double height;

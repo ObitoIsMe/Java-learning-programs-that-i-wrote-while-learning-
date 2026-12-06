@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class AgeChecker {
     public static void main(String[] args){
 
-        //Shopping cart Small Program
+        //Age Checking program
 
         int age;
 

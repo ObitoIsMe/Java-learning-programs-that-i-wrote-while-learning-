@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class HypotenuseCalculator {
     public static void main(String[] args){
 
-        //Shopping cart Small Program
+        //program to find 3d side of a triangle
 
         double a;
         double b;
