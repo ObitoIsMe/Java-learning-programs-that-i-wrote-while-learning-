@@ -19,7 +19,7 @@ public class AgeChecker {
             System.out.println("Your child!");
         }
         else if(age <= 0){
-            System.out.println("Your haven't bron yet!");
+            System.out.println("Your haven't born yet!");
         }
         else{
             System.out.println("Your Entered an invalid!");
