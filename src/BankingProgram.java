@@ -38,6 +38,7 @@ public class BankingProgram {
                 continue;
             }
         }
+
         switch (userchoice) {
             case '1' -> balance(balance);
             case '2' -> {
@@ -51,7 +52,8 @@ public class BankingProgram {
                             System.out.println("Avoid typing Negative numbers or 0.");
                             continue;
                         }
-                    } else {
+                    }
+                    else {
                         scanner.next();
                         System.out.println("Not a valid amount. Amount should be in Number.");
                         System.out.println("Avoid typing Negative numbers or Alphabet.");
@@ -65,7 +67,9 @@ public class BankingProgram {
                         balance -= withdraw;
                         System.out.println("Left Balance is: " + balance);
                         break;
-                    } else {
+
+                    }
+                    else {
                         System.out.println("You don't have enough balance in bank.");
                         System.out.println("Current Balance: " + balance);
                     }
@@ -107,9 +111,6 @@ public class BankingProgram {
                     }
 
                 }
-            }
-            default -> {
-                System.out.println("Invalid Choice");
             }
 
 
